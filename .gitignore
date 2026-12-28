@@ -1,0 +1,23 @@
+# Dados: arquivos públicos da ANAC, ver README para baixar
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.csv
+
+# Credenciais e configurações locais
+.env
+*.env
+.sf/
+.sfdx/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Sistema e editor
+.vscode/
+Thumbs.db
+Desktop.ini
